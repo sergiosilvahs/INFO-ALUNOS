@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Matrículas/Inscrições - InfoAlunos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        <div class="brand-text">
+          <strong>InfoAlunos</strong>
+          <span>Serviço de Informação dos Alunos - v3.1.4</span>
+        </div>
+      </div>
+      <div class="user-area">
+        <span class="lang">PT | EN</span>
+        <div class="avatar" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <nav>
+          <ul>
+            <li><a href="dashboard.html">Início</a></li>
+            <li class="menu-item-with-submenu">
+              <a href="#">Geral</a>
+              <ul class="submenu">
+                <li><a href="processos.html">Processos</a></li>
+                <li><a href="dados-pessoais.html">Dados Pessoais</a></li>
+                <li><a href="privacidade.html">Privacidade</a></li>
+                <li><a href="#">Ajuda</a></li>
+              </ul>
+            </li>
+            <li class="menu-item-with-submenu">
+              <a href="#">Serviços</a>
+              <ul class="submenu">
+                <li><a href="pagamentos.html">Pagamentos</a></li>
+                <li><a href="matriculas.html">Matrículas/Inscrições</a></li>
+                <li><a href="inscricao-turmas.html">Inscrição em Turmas</a></li>
+                <li><a href="requerimentos.html">Requerimentos</a></li>
+                <li><a href="#">Cartão Universitário</a></li>
+                <li><a href="https://www.uma.pt/sobre/servico-apoio-estudantes/accao-social/?IDM=PT&ID0=1765806318&ID1=&ID2=500&ID3=fafd0dd8e61086252f4f22014cdcdc4c" target="_blank" rel="noopener">SASUMa-Bolsas</a></li>
+              </ul>
+            </li>
+            <li class="menu-item-with-submenu">
+              <a href="#">Concursos</a>
+              <ul class="submenu">
+                <li><a href="#">Candidaturas</a></li>
+              </ul>
+            </li>
+            <li class="menu-item-with-submenu">
+              <a href="#">Avaliação</a>
+              <ul class="submenu">
+                <li><a href="pautas.html">Pautas</a></li>
+                <li><a href="#">Reclamação de Nota</a></li>
+                <li><a href="inqueritos.html">Inquéritos</a></li>
+                <li><a href="resultados-inqueritos.html">Resultados de Inquéritos</a></li>
+                <li><a href="#">Inquérito RAIDES</a></li>
+              </ul>
+            </li>
+            <li class="menu-item-with-submenu">
+              <a href="#">Creditações</a>
+              <ul class="submenu">
+                <li><a href="#">Lista de Processos</a></li>
+                <li><a href="#">Novo Processo</a></li>
+              </ul>
+            </li>
+            <li class="menu-item-with-submenu">
+              <a href="#">Documentos</a>
+              <ul class="submenu">
+                <li><a href="#">Acadêmicos</a></li>
+                <li><a href="#">Declarações</a></li>
+              </ul>
+            </li>
+            <li class="menu-item-with-submenu">
+              <a href="#">Aula</a>
+              <ul class="submenu">
+                <li><a href="#">Calendário</a></li>
+                <li><a href="#">Sumários</a></li>
+              </ul>
+            </li>
+            <li class="menu-item-with-submenu">
+              <a href="#">Disciplina</a>
+              <ul class="submenu">
+                <li><a href="#">Ficha</a></li>
+                <li><a href="#">Programa</a></li>
+                <li><a href="#">Ficheiros</a></li>
+              </ul>
+            </li>
+            <li class="menu-item-with-submenu">
+              <a href="#">Curso</a>
+              <ul class="submenu">
+                <li><a href="#">Ficha Curricular</a></li>
+                <li><a href="#">Horários</a></li>
+                <li><a href="#">Histórico de Matrículas/Inscrições</a></li>
+                <li><a href="#">Histórico de Disciplinas Aprovadas</a></li>
+                <li><a href="#">Transição para Bolonha</a></li>
+                <li><a href="#">Plano de Conclusão</a></li>
+                <li><a href="#">Quadro de Prescrição</a></li>
+                <li><a href="#">Actividades Académicas do Aluno</a></li>
+              </ul>
+            </li>
+            <li class="menu-item-with-submenu">
+              <a href="#">Instituição</a>
+              <ul class="submenu">
+                <li><a href="#">Estrutura Orgânica</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Eleições</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main class="content matriculas-content" aria-label="Matrículas/Inscrições">
+        <section class="panel wide matriculas-panel">
+          <h2>Seleccione uma Inscrição</h2>
+          <div class="panel-body">
+            <div class="matriculas-form">
+              <div class="form-group">
+                <label for="curso">Curso</label>
+                <select id="curso" class="curso-select">
+                  <option value="11024" selected>(11024) Tecnologias e Programação de Sistemas de Informação - Sem Ramos - Especialidades - Curso Técnico Superior Profissional</option>
+                  <option value="outro">Outro curso...</option>
+                </select>
+              </div>
+
+              <div class="consent-box">
+                <div class="consent-icon">?</div>
+                <div class="consent-content">
+                  <p>O acesso às inscrições está condicionado à resposta obrigatória dos seguintes consentimentos:</p>
+                  <ul>
+                    <li>Correio Eletrónico Institucional</li>
+                    <li>Informação não Académica</li>
+                  </ul>
+                  <p>Para aceder aos consentimentos, utilize o menu <strong>Geral > Privacidade</strong> da plataforma InfoAlunos.</p>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" class="btn-iniciar">
+                  Iniciar Inscrição
+                  <span class="arrow">→</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer-extended">
+      <div class="footer-content">
+        <div class="footer-info">
+          <p>© Universidade da Madeira - Gabinete de Desenvolvimento de Aplicações Informáticas - Proteção de Dados e Termos de Utilização</p>
+          <p>Colégio dos Jesuitas, 9000-081 Funchal | Tel: +351 291 209400 | Fax: +351 291 209410</p>
+          <p>Processado em 0.25 segundos - powered by hydra framework</p>
+        </div>
+        <div class="footer-logos">
+          <span class="footer-logo-text">madeira digital</span>
+          <span class="footer-logo-text">POSI</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+

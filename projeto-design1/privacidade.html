@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacidade e Consentimentos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        <div class="brand-text">
+          <strong>InfoAlunos</strong>
+          <span>Serviço de Informação dos Alunos - v3.1.4</span>
+        </div>
+      </div>
+      <div class="user-area">
+        <span class="lang">PT | EN</span>
+        <div class="avatar" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <nav>
+          <ul>
+            <li><a href="dashboard.html">Início</a></li>
+
+            <li class="menu-item-with-submenu">
+              <input type="checkbox" id="menu-geral" class="menu-toggle" checked />
+              <label for="menu-geral">Geral</label>
+              <ul class="submenu">
+                <li><a href="processos.html">Processos</a></li>
+                <li><a href="dados-pessoais.html">Dados Pessoais</a></li>
+                <li><a href="privacidade.html">Privacidade</a></li>
+                <li><a href="#">Ajuda</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-item-with-submenu">
+              <input type="checkbox" id="menu-servicos" class="menu-toggle" />
+              <label for="menu-servicos">Serviços</label>
+              <ul class="submenu">
+                <li><a href="pagamentos.html">Pagamentos</a></li>
+                <li><a href="matriculas.html">Matrículas/Inscrições</a></li>
+                <li><a href="inscricao-turmas.html">Inscrição em Turmas</a></li>
+                <li><a href="requerimentos.html">Requerimentos</a></li>
+                <li><a href="cartao.html">Cartão Universitário</a></li>
+                <li><a href="https://www.uma.pt/sobre/servico-apoio-estudantes/accao-social/?IDM=PT&ID0=1765806318&ID1=&ID2=500&ID3=fafd0dd8e61086252f4f22014cdcdc4c" target="_blank" rel="noopener">SASUMa-Bolsas</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-item-with-submenu">
+              <input type="checkbox" id="menu-concursos" class="menu-toggle" />
+              <label for="menu-concursos">Concursos</label>
+              <ul class="submenu">
+                <li><a href="#">Candidaturas</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-item-with-submenu">
+              <input type="checkbox" id="menu-avaliacao" class="menu-toggle" />
+              <label for="menu-avaliacao">Avaliação</label>
+              <ul class="submenu">
+                <li><a href="pautas.html">Pautas</a></li>
+                <li><a href="#">Reclamação de Nota</a></li>
+                <li><a href="inqueritos.html">Inquéritos</a></li>
+                <li><a href="resultados-inqueritos.html">Resultados de Inquéritos</a></li>
+                <li><a href="#">Inquérito RAIDES</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-item-with-submenu">
+              <input type="checkbox" id="menu-creditacoes" class="menu-toggle" />
+              <label for="menu-creditacoes">Creditações</label>
+              <ul class="submenu">
+                <li><a href="#">Lista de Processos</a></li>
+                <li><a href="#">Novo Processo</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-item-with-submenu">
+              <input type="checkbox" id="menu-documentos" class="menu-toggle" />
+              <label for="menu-documentos">Documentos</label>
+              <ul class="submenu">
+                <li><a href="#">Acadêmicos</a></li>
+                <li><a href="#">Declarações</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-item-with-submenu">
+              <input type="checkbox" id="menu-aula" class="menu-toggle" />
+              <label for="menu-aula">Aula</label>
+              <ul class="submenu">
+                <li><a href="#">Calendário</a></li>
+                <li><a href="#">Sumários</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-item-with-submenu">
+              <input type="checkbox" id="menu-disciplina" class="menu-toggle" />
+              <label for="menu-disciplina">Disciplina</label>
+              <ul class="submenu">
+                <li><a href="#">Ficha</a></li>
+                <li><a href="#">Programa</a></li>
+                <li><a href="#">Ficheiros</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-item-with-submenu">
+              <input type="checkbox" id="menu-curso" class="menu-toggle" />
+              <label for="menu-curso">Curso</label>
+              <ul class="submenu">
+                <li><a href="#">Ficha Curricular</a></li>
+                <li><a href="#">Horários</a></li>
+                <li><a href="#">Histórico de Matrículas/Inscrições</a></li>
+                <li><a href="#">Histórico de Disciplinas Aprovadas</a></li>
+                <li><a href="#">Transição para Bolonha</a></li>
+                <li><a href="#">Plano de Conclusão</a></li>
+                <li><a href="#">Quadro de Prescrição</a></li>
+                <li><a href="#">Actividades Académicas do Aluno</a></li>
+              </ul>
+            </li>
+
+            <li class="menu-item-with-submenu">
+              <input type="checkbox" id="menu-instituicao" class="menu-toggle" />
+              <label for="menu-instituicao">Instituição</label>
+              <ul class="submenu">
+                <li><a href="#">Estrutura Orgânica</a></li>
+              </ul>
+            </li>
+
+            <li><a href="#">Eleições</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main class="content privacidade-content" aria-label="Conteúdos">
+        <section class="panel wide privacidade-hero">
+          <h2>Privacidade e Consentimentos</h2>
+          <div class="panel-body">
+            <p>
+              Deverá clicar sobre cada um dos diferentes itens abaixo de modo a permitir ou recusar a utilização dos seus dados pessoais.
+            </p>
+          </div>
+        </section>
+
+        <section class="panel wide">
+          <h2>Consentimentos ativos</h2>
+          <div class="panel-body consent-grid">
+            <article class="consent-card">
+              <header>
+                <div>
+                  <p class="consent-title">Comunicações institucionais</p>
+                  <p class="consent-desc">Receber emails e notificações sobre avisos e prazos académicos.</p>
+                </div>
+                <div class="toggle">
+                  <input type="checkbox" id="consent-comms" checked />
+                  <label for="consent-comms">Permitir</label>
+                </div>
+              </header>
+            </article>
+
+            <article class="consent-card">
+              <header>
+                <div>
+                  <p class="consent-title">Dados para estatísticas internas</p>
+                  <p class="consent-desc">Uso anónimo dos seus dados para métricas e melhoria de serviços.</p>
+                </div>
+                <div class="toggle">
+                  <input type="checkbox" id="consent-stats" checked />
+                  <label for="consent-stats">Permitir</label>
+                </div>
+              </header>
+            </article>
+
+            <article class="consent-card">
+              <header>
+                <div>
+                  <p class="consent-title">Partilha com parceiros</p>
+                  <p class="consent-desc">Autorizar a partilha mínima necessária com parceiros académicos.</p>
+                </div>
+                <div class="toggle">
+                  <input type="checkbox" id="consent-partners" />
+                  <label for="consent-partners">Permitir</label>
+                </div>
+              </header>
+            </article>
+
+            <article class="consent-card">
+              <header>
+                <div>
+                  <p class="consent-title">Cartão Universitário</p>
+                  <p class="consent-desc">Consentimento para emissão/renovação do cartão universitário.</p>
+                </div>
+                <div class="toggle">
+                  <input type="checkbox" id="consent-card" checked />
+                  <label for="consent-card">Permitir</label>
+                </div>
+              </header>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel wide">
+          <h2>Notas de privacidade</h2>
+          <div class="panel-body">
+            <ul class="notices">
+              <li>Os consentimentos podem ser alterados a qualquer momento.</li>
+              <li>A revogação pode impactar algumas funcionalidades da plataforma.</li>
+              <li>Em caso de dúvida, contacte a Unidade de Assuntos Académicos.</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <a class="back" href="index.html">← Terminar sessão</a>
+      <span>© Universidade da Madeira</span>
+    </footer>
+  </body>
+</html>
+
