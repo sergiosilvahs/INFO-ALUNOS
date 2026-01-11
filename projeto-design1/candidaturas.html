@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Candidaturas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        <div class="brand-text">
+          <strong>InfoAlunos</strong>
+          <span>Serviço de Informação dos Alunos - v3.1.4</span>
+        </div>
+      </div>
+      <div class="user-area">
+        <span class="lang">PT | EN</span>
+        <div class="avatar" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <nav>
+          <ul>
+            <li><a href="dashboard.html">Voltar</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-logo">
+          <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        </div>
+      </aside>
+
+      <main class="content candidaturas-content" aria-label="Candidaturas">
+        <section class="panel wide candidaturas-panel">
+          <div class="candidaturas-header">
+            <div class="candidaturas-title-info">
+              <div class="info-line">
+                <span class="info-label">Concurso:</span>
+                <span class="info-value"></span>
+              </div>
+              <div class="info-line">
+                <span class="info-label">Curso:</span>
+                <span class="info-value"></span>
+              </div>
+            </div>
+            <div class="candidaturas-search">
+              <input type="text" class="search-input" placeholder="Pesquisar..." />
+              <button type="button" class="btn-pesquisar">Pesquisar</button>
+            </div>
+          </div>
+
+          <div class="panel-body candidaturas-table-body">
+            <div class="table-container">
+              <table class="table candidaturas-table">
+                <thead>
+                  <tr>
+                    <th>Concurso</th>
+                    <th>Fase</th>
+                    <th>Tipo Curso</th>
+                    <th>Curso</th>
+                    <th>Vagas</th>
+                    <th>Candidatura</th>
+                    <th>Cand. Aluno</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td colspan="7" style="text-align: center; padding: 40px; color: var(--muted);">
+                      Sem resultados.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="candidaturas-instructions">
+            <p>Click on "Submit Application" and then on "Confirm Submission"</p>
+            <p>Clique em "Submeter Candidatura" e depois em "Confirmar Submissão"</p>
+          </div>
+
+          <div class="candidaturas-actions">
+            <button type="button" class="btn-submeter">Submeter Candidatura</button>
+            <button type="button" class="btn-confirmar">Confirmar Submissão</button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-content-left">
+        <a class="back" href="index.html">← Terminar sessão</a>
+      </div>
+      <div class="footer-logo">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+      </div>
+      <div class="footer-content-right">
+        <span>© Universidade da Madeira</span>
+      </div>
+    </footer>
+
+    <style>
+      .candidaturas-content {
+        grid-template-columns: 1fr;
+      }
+
+      .candidaturas-panel {
+        padding: 0;
+      }
+
+      .candidaturas-header {
+        padding: 24px 32px;
+        border-bottom: 1px solid var(--border);
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 30px;
+        background: linear-gradient(180deg, rgba(20, 25, 28, 0.9) 0%, rgba(16, 20, 23, 0.85) 100%);
+      }
+
+      .candidaturas-title-info {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .info-line {
+        display: flex;
+        gap: 12px;
+      }
+
+      .info-label {
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 500;
+      }
+
+      .info-value {
+        color: var(--text);
+        font-size: 13px;
+      }
+
+      .candidaturas-search {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .search-input {
+        padding: 8px 12px;
+        background: var(--panel-solid);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        color: var(--text);
+        font-size: 14px;
+        min-width: 200px;
+      }
+
+      .search-input:focus {
+        outline: none;
+        border-color: var(--teal);
+        box-shadow: 0 0 0 3px rgba(10, 131, 164, 0.1);
+      }
+
+      .candidaturas-table-body {
+        padding: 0;
+        overflow-x: auto;
+      }
+
+      .table-container {
+        overflow-x: auto;
+      }
+
+      .candidaturas-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .candidaturas-table thead th {
+        background: linear-gradient(180deg, rgba(20, 25, 28, 0.9) 0%, rgba(16, 20, 23, 0.85) 100%);
+        color: var(--text);
+        font-weight: 600;
+        font-size: 13px;
+        padding: 14px 12px;
+        text-align: left;
+        border-bottom: 2px solid var(--border);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+      }
+
+      .candidaturas-table tbody td {
+        padding: 12px 10px;
+        border-bottom: 1px solid var(--border);
+        font-size: 13px;
+        color: var(--text);
+      }
+
+      .candidaturas-table tbody tr:nth-child(odd) {
+        background: rgba(26, 31, 35, 0.4);
+      }
+
+      .candidaturas-table tbody tr:hover {
+        background: rgba(10, 131, 164, 0.15);
+        transform: scale(1.01);
+        box-shadow: 0 2px 8px rgba(10, 131, 164, 0.2);
+      }
+
+      .candidaturas-table tbody a {
+        color: var(--link);
+        text-decoration: none;
+      }
+
+      .candidaturas-table tbody a:hover {
+        text-decoration: underline;
+      }
+
+      .candidaturas-instructions {
+        padding: 20px 30px;
+        border-top: 1px solid var(--border);
+        background: rgba(16, 20, 23, 0.6);
+      }
+
+      .candidaturas-instructions p {
+        margin: 8px 0;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.5;
+      }
+
+      .candidaturas-actions {
+        padding: 20px 30px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        background: rgba(16, 20, 23, 0.8);
+      }
+
+      .btn-submeter,
+      .btn-confirmar {
+        padding: 12px 36px;
+        background: linear-gradient(135deg, var(--teal) 0%, var(--teal-dark) 100%);
+        border: 1px solid var(--teal);
+        border-radius: 6px;
+        color: white;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        box-shadow: 0 2px 8px rgba(10, 131, 164, 0.3);
+      }
+
+      .btn-submeter:hover,
+      .btn-confirmar:hover {
+        background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal) 100%);
+        border-color: var(--teal-light);
+        box-shadow: 0 4px 16px rgba(10, 131, 164, 0.4);
+        transform: translateY(-2px);
+      }
+
+      .btn-submeter:active,
+      .btn-confirmar:active {
+        transform: translateY(0);
+        box-shadow: 0 2px 8px rgba(10, 131, 164, 0.3);
+      }
+
+      .btn-confirmar {
+        background: linear-gradient(135deg, rgba(42, 48, 54, 0.9) 0%, rgba(26, 31, 35, 0.9) 100%);
+        border-color: var(--border);
+        color: var(--text);
+      }
+
+      .btn-confirmar:hover {
+        background: linear-gradient(135deg, rgba(51, 58, 64, 0.95) 0%, rgba(36, 42, 47, 0.95) 100%);
+        border-color: var(--teal);
+        box-shadow: 0 4px 16px rgba(10, 131, 164, 0.3);
+      }
+
+      @media (max-width: 920px) {
+        .candidaturas-header {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        .candidaturas-search {
+          width: 100%;
+        }
+
+        .search-input {
+          flex: 1;
+        }
+
+        .candidaturas-actions {
+          flex-direction: column;
+        }
+
+        .btn-submeter,
+        .btn-confirmar {
+          width: 100%;
+        }
+      }
+    </style>
+  </body>
+</html>

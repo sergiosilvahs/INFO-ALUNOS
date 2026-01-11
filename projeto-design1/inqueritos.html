@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inquéritos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        <div class="brand-text">
+          <strong>InfoAlunos</strong>
+          <span>Serviço de Informação dos Alunos - v3.1.4</span>
+        </div>
+      </div>
+      <div class="user-area">
+        <span class="lang">PT | EN</span>
+        <div class="avatar" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <nav>
+          <ul>
+            <li><a href="dashboard.html">Voltar</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-logo">
+          <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        </div>
+      </aside>
+
+      <main class="content inqueritos-content" aria-label="Inquéritos">
+        <section class="panel wide">
+          <h2>Pesquisa de Inquéritos</h2>
+          <div class="panel-body inqueritos-form">
+            <div class="field">
+              <label for="inqu-nome">Inquérito</label>
+              <div class="field-inline">
+                <select id="inqu-nome">
+                  <option>Selecione...</option>
+                </select>
+                <button type="button" class="btn-pesquisar">Pesquisar...</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel wide">
+          <h2>Inquérito - Detalhe</h2>
+          <div class="panel-body">
+            <div class="alert-info">
+              <span class="info-icon">ℹ</span>
+              <span>Deve ser seleccionado o inquérito ou o Utilizador não tem acesso ao inquérito escolhido.</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-content-left">
+        <a class="back" href="index.html">← Terminar sessão</a>
+      </div>
+      <div class="footer-logo">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+      </div>
+      <div class="footer-content-right">
+        <span>© Universidade da Madeira</span>
+      </div>
+    </footer>
+  </body>
+</html>
+
+

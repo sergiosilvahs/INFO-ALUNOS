@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>infoalunos.uma.pt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="login-card" aria-label="Formulário de autenticação">
+        <header class="card-header">
+          <img src="assets/logo_uma.png" alt="Universidade da Madeira" width="160" height="48"/>
+          <p class="subtitle">UNIVERSIDADE da MADEIRA</p>
+          <h1 class="title">infoalunos.uma.pt</h1>
+        </header>
+
+        <form class="form" action="dashboard.html" method="get">
+          <label class="field">
+            <span class="visually-hidden">Nº de Aluno</span>
+            <input
+              type="text"
+              inputmode="numeric"
+              placeholder="Nº de Aluno"
+              autocomplete="username"
+              required
+            />
+          </label>
+
+          <label class="field">
+            <span class="visually-hidden">Password</span>
+            <input
+              type="password"
+              placeholder="Password"
+              autocomplete="current-password"
+              required
+            />
+          </label>
+
+          <button class="primary" type="submit">Entrar</button>
+
+          <a class="recover" href="#">Recuperar password</a>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
+
+

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Declarações - InfoAlunos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        <div class="brand-text">
+          <strong>InfoAlunos</strong>
+          <span>Serviço de Informação dos Alunos - v3.1.4</span>
+        </div>
+      </div>
+      <div class="user-area">
+        <span class="lang">PT | EN</span>
+        <div class="avatar" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <nav>
+          <ul>
+            <li><a href="dashboard.html">Voltar</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-logo">
+          <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        </div>
+      </aside>
+
+      <main class="content declaracoes-content" aria-label="Declarações">
+        <section class="panel wide declaracoes-panel">
+          <div class="panel-body declaracoes-body">
+            <div class="declaracoes-curso">
+              <select class="curso-select">
+                <option value="2025/26-ctesp-tpsi">2025/26 - CTeSP - Tecnologias e Programação de Sistemas de Informação</option>
+              </select>
+            </div>
+
+            <h2 class="declaracoes-title">Documentos / Declarações Sociais</h2>
+
+            <div class="declaracoes-instructions">
+              <p>A emissão dos documentos relativos a declarações sociais é imediata, sendo gerada pelo sistema de forma automática. Outro tipo de declarações devem ser solicitadas através do menu Serviços>Requerimentos>Submeter novo/Detalhe. Poderá também consultar documentos relativos a atos académicos através do menu Documentos>Académicos.</p>
+            </div>
+
+            <div class="declaracoes-cards">
+              <div class="declaracao-card">
+                <div class="document-icon">
+                  <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="4" y="4" width="16" height="20" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                    <path d="M8 8h8M8 12h8M8 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <h3>Declaração de aproveitamento para fins sociais</h3>
+                <button type="button" class="btn-emitir btn-disabled" disabled>Emitir</button>
+              </div>
+
+              <div class="declaracao-card">
+                <div class="document-icon">
+                  <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="4" y="4" width="16" height="20" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+                    <path d="M8 8h8M8 12h8M8 16h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </div>
+                <h3>Declaração de matrícula para fins sociais</h3>
+                <button type="button" class="btn-emitir">Emitir</button>
+              </div>
+            </div>
+
+            <div class="warning-banner">
+              <div class="warning-icon">
+                <svg width="20" height="20" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zM7 4a1 1 0 0 1 2 0v4a1 1 0 1 1-2 0V4zm1 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2z" fill="currentColor"/>
+                </svg>
+              </div>
+              <div class="warning-text">
+                Não é possível emitir a Declaração de aproveitamento para fins sociais. Só é possível emitir a declaração quando não tiver pagamentos em falta no ano letivo 2025/26.
+              </div>
+              <button type="button" class="warning-close" aria-label="Fechar">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4.646 4.646a.5.5 0 0 1 .708 0L8 7.293l2.646-2.647a.5.5 0 0 1 .708.708L8.707 8l2.647 2.646a.5.5 0 0 1-.708.708L8 8.707l-2.646 2.647a.5.5 0 0 1-.708-.708L7.293 8 4.646 5.354a.5.5 0 0 1 0-.708z" fill="currentColor"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-content-left">
+        <a class="back" href="index.html">← Terminar sessão</a>
+      </div>
+      <div class="footer-logo">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+      </div>
+      <div class="footer-content-right">
+        <span>© Universidade da Madeira</span>
+      </div>
+    </footer>
+
+    <style>
+      .declaracoes-content {
+        grid-template-columns: 1fr;
+      }
+
+      .declaracoes-body {
+        padding: 30px;
+      }
+
+      .declaracoes-curso {
+        margin-bottom: 30px;
+      }
+
+      .curso-select {
+        width: 100%;
+        padding: 10px 12px;
+        background: var(--panel-solid);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        color: var(--text);
+        font-size: 14px;
+        font-family: inherit;
+        cursor: pointer;
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23b9c4ce' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 10px center;
+        padding-right: 35px;
+      }
+
+      .curso-select:focus {
+        outline: none;
+        border-color: var(--teal);
+        box-shadow: 0 0 0 3px rgba(10, 131, 164, 0.1);
+      }
+
+      .declaracoes-title {
+        color: var(--link);
+        font-size: 20px;
+        font-weight: 600;
+        margin: 0 0 20px 0;
+      }
+
+      .declaracoes-instructions {
+        margin-bottom: 30px;
+        padding: 22px;
+        background: linear-gradient(135deg, rgba(30, 36, 40, 0.7) 0%, rgba(26, 31, 35, 0.6) 100%);
+        border: 1px solid var(--border);
+        border-left: 3px solid var(--teal);
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+      }
+
+      .declaracoes-instructions p {
+        margin: 0;
+        color: var(--text);
+        font-size: 14px;
+        line-height: 1.6;
+      }
+
+      .declaracoes-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 24px;
+        margin-bottom: 30px;
+      }
+
+      .declaracao-card {
+        background: linear-gradient(135deg, rgba(30, 36, 40, 0.8) 0%, rgba(26, 31, 35, 0.8) 100%);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 32px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 24px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      }
+
+      .declaracao-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3), 0 0 24px rgba(10, 131, 164, 0.15);
+        border-color: rgba(255, 255, 255, 0.2);
+      }
+
+      .document-icon {
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .declaracao-card h3 {
+        margin: 0;
+        color: var(--text);
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 1.4;
+      }
+
+      .btn-emitir {
+        padding: 12px 36px;
+        background: linear-gradient(135deg, var(--teal) 0%, var(--teal-dark) 100%);
+        border: 1px solid var(--teal);
+        border-radius: 6px;
+        color: white;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        width: 100%;
+        max-width: 200px;
+        box-shadow: 0 2px 8px rgba(10, 131, 164, 0.3);
+      }
+
+      .btn-emitir:hover:not(:disabled) {
+        background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal) 100%);
+        border-color: var(--teal-light);
+        box-shadow: 0 4px 16px rgba(10, 131, 164, 0.4);
+        transform: translateY(-2px);
+      }
+
+      .btn-emitir:active:not(:disabled) {
+        transform: translateY(0);
+        box-shadow: 0 2px 8px rgba(10, 131, 164, 0.3);
+      }
+
+      .btn-disabled {
+        background: #555;
+        border-color: #555;
+        color: #999;
+        cursor: not-allowed;
+        opacity: 0.6;
+      }
+
+      .warning-banner {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 20px 24px;
+        background: linear-gradient(135deg, #ffc107 0%, #ffb300 100%);
+        border-radius: 8px;
+        margin-top: 30px;
+        position: relative;
+        box-shadow: 0 4px 16px rgba(255, 193, 7, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+      }
+
+      .warning-icon {
+        flex-shrink: 0;
+        color: #000;
+        margin-top: 2px;
+      }
+
+      .warning-text {
+        flex: 1;
+        color: #000;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .warning-close {
+        flex-shrink: 0;
+        background: none;
+        border: none;
+        color: #000;
+        cursor: pointer;
+        padding: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0.7;
+        transition: opacity 0.2s ease;
+      }
+
+      .warning-close:hover {
+        opacity: 1;
+      }
+
+      @media (max-width: 920px) {
+        .declaracoes-cards {
+          grid-template-columns: 1fr;
+        }
+
+        .declaracoes-body {
+          padding: 20px;
+        }
+      }
+    </style>
+  </body>
+</html>

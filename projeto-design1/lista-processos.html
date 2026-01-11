@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lista de Processos - InfoAlunos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        <div class="brand-text">
+          <strong>InfoAlunos</strong>
+          <span>Serviço de Informação dos Alunos - v3.1.4</span>
+        </div>
+      </div>
+      <div class="user-area">
+        <span class="lang">PT | EN</span>
+        <div class="avatar" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <nav>
+          <ul>
+            <li><a href="dashboard.html">Voltar</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-logo">
+          <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        </div>
+      </aside>
+
+      <main class="content lista-processos-content" aria-label="Lista de Processos">
+        <section class="panel wide lista-processos-panel">
+          <div class="lista-processos-header">
+            <h2>Lista</h2>
+            <div class="lista-processos-icon">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 4L4 8h8L8 4z" fill="currentColor"/>
+              </svg>
+            </div>
+          </div>
+          <div class="panel-body lista-processos-body">
+            <div class="lista-processos-empty">Sem processos disponíveis.</div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-content-left">
+        <a class="back" href="index.html">← Terminar sessão</a>
+      </div>
+      <div class="footer-logo">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+      </div>
+      <div class="footer-content-right">
+        <span>© Universidade da Madeira</span>
+      </div>
+    </footer>
+
+    <style>
+      .lista-processos-content {
+        grid-template-columns: 1fr;
+      }
+
+      .lista-processos-panel {
+        padding: 0;
+      }
+
+      .lista-processos-header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 18px 24px;
+        background: linear-gradient(135deg, #000000 0%, #0a0a0a 100%);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+      }
+
+      .lista-processos-header h2 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      .lista-processos-icon {
+        color: var(--link);
+        display: flex;
+        align-items: center;
+        margin-top: 2px;
+      }
+
+      .lista-processos-body {
+        padding: 24px;
+        min-height: 400px;
+        background: linear-gradient(135deg, rgba(10, 14, 20, 0.6) 0%, rgba(10, 14, 20, 0.4) 100%);
+      }
+
+      .lista-processos-empty {
+        color: var(--muted);
+        font-size: 14px;
+        text-align: center;
+        padding: 60px 20px;
+        background: rgba(26, 31, 35, 0.3);
+        border-radius: 8px;
+        border: 1px dashed var(--border);
+      }
+    </style>
+  </body>
+</html>

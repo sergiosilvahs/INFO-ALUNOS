@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calendário - InfoAlunos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        <div class="brand-text">
+          <strong>InfoAlunos</strong>
+          <span>Serviço de Informação dos Alunos - v3.1.4</span>
+        </div>
+      </div>
+      <div class="user-area">
+        <span class="lang">PT | EN</span>
+        <div class="avatar" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <nav>
+          <ul>
+            <li><a href="dashboard.html">Voltar</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-logo">
+          <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        </div>
+      </aside>
+
+      <main class="content calendario-content" aria-label="Calendário">
+        <section class="panel wide">
+          <h2>Pesquisa de Disciplinas</h2>
+          <div class="panel-body calendario-search">
+            <div class="field">
+              <label for="ano-lectivo-calendario">Ano Lectivo</label>
+              <div class="field-inline">
+                <select id="ano-lectivo-calendario">
+                  <option value="2025/26">2025/26</option>
+                  <option value="2024/25">2024/25</option>
+                  <option value="2023/24">2023/24</option>
+                </select>
+                <button type="button" class="btn-pesquisar">Pesquisar...</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="disciplina-calendario">Disciplina</label>
+              <div class="field-inline">
+                <select id="disciplina-calendario">
+                  <option value="">Selecione...</option>
+                </select>
+                <button type="button" class="btn-pesquisar">Pesquisar...</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel wide calendario-panel">
+          <div class="calendario-header">
+            <h2>Calendário</h2>
+            <div class="calendario-controls">
+              <select class="calendario-month-select">
+                <option value="">Selecione mês/ano</option>
+              </select>
+              <button type="button" class="btn-calendario">Calendário</button>
+            </div>
+          </div>
+          <div class="panel-body calendario-body">
+            <div class="calendar-container">
+              <table class="calendar-table">
+                <thead>
+                  <tr>
+                    <th>Domingo</th>
+                    <th>Segunda</th>
+                    <th>Terça</th>
+                    <th>Quarta</th>
+                    <th>Quinta</th>
+                    <th>Sexta</th>
+                    <th>Sábado</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="empty-day"></td>
+                    <td class="empty-day"></td>
+                    <td class="empty-day"></td>
+                    <td class="empty-day"></td>
+                    <td class="day">1</td>
+                    <td class="day">2</td>
+                    <td class="day">3</td>
+                  </tr>
+                  <tr>
+                    <td class="day">4</td>
+                    <td class="day">5</td>
+                    <td class="day">6</td>
+                    <td class="day">7</td>
+                    <td class="day">8</td>
+                    <td class="day">9</td>
+                    <td class="day">10</td>
+                  </tr>
+                  <tr>
+                    <td class="day">11</td>
+                    <td class="day">12</td>
+                    <td class="day">13</td>
+                    <td class="day">14</td>
+                    <td class="day">15</td>
+                    <td class="day">16</td>
+                    <td class="day">17</td>
+                  </tr>
+                  <tr>
+                    <td class="day">18</td>
+                    <td class="day">19</td>
+                    <td class="day">20</td>
+                    <td class="day">21</td>
+                    <td class="day">22</td>
+                    <td class="day">23</td>
+                    <td class="day">24</td>
+                  </tr>
+                  <tr>
+                    <td class="day">25</td>
+                    <td class="day">26</td>
+                    <td class="day">27</td>
+                    <td class="day">28</td>
+                    <td class="day">29</td>
+                    <td class="day">30</td>
+                    <td class="day">31</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-content-left">
+        <a class="back" href="index.html">← Terminar sessão</a>
+      </div>
+      <div class="footer-logo">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+      </div>
+      <div class="footer-content-right">
+        <span>© Universidade da Madeira</span>
+      </div>
+    </footer>
+
+    <style>
+      .calendario-content {
+        grid-template-columns: 1fr;
+      }
+
+      .calendario-search {
+        padding: 30px;
+      }
+
+      .calendario-search .field {
+        margin-bottom: 20px;
+      }
+
+      .calendario-search .field:last-child {
+        margin-bottom: 0;
+      }
+
+      .calendario-search label {
+        display: block;
+        font-size: 13px;
+        color: var(--text);
+        font-weight: 500;
+        margin-bottom: 8px;
+      }
+
+      .field-inline {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .field-inline select {
+        flex: 1;
+        padding: 10px 12px;
+        background: var(--panel-solid);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        color: var(--text);
+        font-size: 14px;
+        font-family: inherit;
+        cursor: pointer;
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23b9c4ce' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 10px center;
+        padding-right: 35px;
+      }
+
+      .field-inline select:focus {
+        outline: none;
+        border-color: var(--teal);
+        box-shadow: 0 0 0 3px rgba(10, 131, 164, 0.1);
+      }
+
+      .btn-pesquisar {
+        padding: 10px 24px;
+        background: linear-gradient(135deg, var(--teal) 0%, var(--teal-dark) 100%);
+        border: 1px solid var(--teal);
+        border-radius: 6px;
+        color: white;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        white-space: nowrap;
+        box-shadow: 0 2px 8px rgba(10, 131, 164, 0.3);
+      }
+
+      .btn-pesquisar:hover {
+        background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal) 100%);
+        border-color: var(--teal-light);
+        box-shadow: 0 4px 16px rgba(10, 131, 164, 0.4);
+        transform: translateY(-1px);
+      }
+
+      .btn-pesquisar:active {
+        transform: translateY(0);
+        box-shadow: 0 2px 8px rgba(10, 131, 164, 0.3);
+      }
+
+      .calendario-panel {
+        padding: 0;
+      }
+
+      .calendario-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 22px 32px;
+        border-bottom: 1px solid var(--border);
+        background: linear-gradient(180deg, rgba(20, 25, 28, 0.9) 0%, rgba(16, 20, 23, 0.85) 100%);
+      }
+
+      .calendario-header h2 {
+        margin: 0;
+        font-size: 16px;
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      .calendario-controls {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+
+      .calendario-month-select {
+        padding: 8px 12px;
+        background: var(--panel-solid);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        color: var(--text);
+        font-size: 14px;
+        font-family: inherit;
+        cursor: pointer;
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23b9c4ce' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 10px center;
+        padding-right: 35px;
+      }
+
+      .calendario-month-select:focus {
+        outline: none;
+        border-color: var(--teal);
+        box-shadow: 0 0 0 3px rgba(10, 131, 164, 0.1);
+      }
+
+      .btn-calendario {
+        padding: 8px 20px;
+        background: linear-gradient(to bottom, #2a3036, #1a1f23);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        color: var(--text);
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+
+      .btn-calendario:hover {
+        background: linear-gradient(to bottom, #333a40, #242a2f);
+        border-color: var(--teal);
+      }
+
+      .calendario-body {
+        padding: 30px;
+      }
+
+      .calendar-container {
+        overflow-x: auto;
+      }
+
+      .calendar-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      .calendar-table thead th {
+        background: linear-gradient(180deg, #8b4513 0%, #6b3410 100%);
+        color: white;
+        font-weight: 600;
+        font-size: 13px;
+        padding: 14px 8px;
+        text-align: center;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      }
+
+      .calendar-table tbody td {
+        width: 14.28%;
+        height: 90px;
+        padding: 10px 8px;
+        border: 1px solid var(--border);
+        background: rgba(26, 31, 35, 0.5);
+        color: var(--text);
+        font-size: 14px;
+        text-align: center;
+        vertical-align: top;
+        transition: all 0.2s ease;
+        position: relative;
+      }
+
+      .calendar-table tbody td.day {
+        background: linear-gradient(180deg, rgba(30, 36, 40, 0.7) 0%, rgba(26, 31, 35, 0.6) 100%);
+        font-weight: 500;
+      }
+
+      .calendar-table tbody td.empty-day {
+        background: rgba(10, 14, 20, 0.4);
+        opacity: 0.5;
+      }
+
+      .calendar-table tbody td:hover.day {
+        background: linear-gradient(180deg, rgba(10, 131, 164, 0.2) 0%, rgba(10, 131, 164, 0.15) 100%);
+        cursor: pointer;
+        transform: scale(1.02);
+        box-shadow: inset 0 0 12px rgba(10, 131, 164, 0.2);
+        border-color: rgba(10, 131, 164, 0.3);
+        z-index: 1;
+      }
+
+      @media (max-width: 920px) {
+        .calendario-header {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 15px;
+        }
+
+        .calendario-controls {
+          width: 100%;
+          flex-direction: column;
+        }
+
+        .calendario-month-select,
+        .btn-calendario {
+          width: 100%;
+        }
+
+        .field-inline {
+          flex-direction: column;
+        }
+
+        .btn-pesquisar {
+          width: 100%;
+        }
+
+        .calendar-table tbody td {
+          height: 60px;
+          font-size: 12px;
+        }
+      }
+    </style>
+  </body>
+</html>

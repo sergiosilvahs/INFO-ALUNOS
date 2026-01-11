@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ajuda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashboard.css" />
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        <div class="brand-text">
+          <strong>InfoAlunos</strong>
+          <span>Serviço de Informação dos Alunos - v3.1.4</span>
+        </div>
+      </div>
+      <div class="user-area">
+        <span class="lang">PT | EN</span>
+        <div class="avatar" aria-hidden="true"></div>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <nav>
+          <ul>
+            <li><a href="dashboard.html">Voltar</a></li>
+          </ul>
+        </nav>
+        <div class="sidebar-logo">
+          <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+        </div>
+      </aside>
+
+      <main class="content ajuda-content" aria-label="Ajuda">
+        <!-- Coluna Esquerda: Contactos -->
+        <section class="panel ajuda-contactos">
+          <h2>Contactos</h2>
+          <div class="panel-body ajuda-contactos-body">
+            <div class="contacto-item">
+              <h3>Reitoria da Universidade da Madeira</h3>
+              <p>Colégio dos Jesuitas - Rua dos Ferreiros, 9000-082 Funchal - Portugal</p>
+              <p>Tel:(+351) 291209400</p>
+              <p><a href="mailto:gabinete@reitoria.uma.pt">gabinete@reitoria.uma.pt</a></p>
+            </div>
+
+            <div class="contacto-item">
+              <h3>Campus Universitário da Penteada</h3>
+              <p>Caminho da Penteada 9020-105 Funchal</p>
+              <p>Tel: (+351) 291705000</p>
+            </div>
+
+            <div class="contacto-item">
+              <h3>Gabinete de Apoio ao Estudante</h3>
+              <p>Campus Universitário da Penteada, 9020-105 Funchal</p>
+              <p>Tel: (+351) 291705270</p>
+              <p><a href="https://www.uma.pt/sobre/servico-apoio-estudantes/gabinete-de-apoio-ao-estudante/" target="_blank" rel="noopener">https://www.uma.pt/sobre/servico-apoio-estudantes/gabinete-de-apoio-ao-estudante/</a></p>
+              <p><a href="mailto:apoio.estudante@mail.uma.pt">apoio.estudante@mail.uma.pt</a></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Coluna Direita: Contacto Directo -->
+        <section class="panel ajuda-formulario">
+          <h2>Contacto Directo</h2>
+          <div class="panel-body ajuda-formulario-body">
+            <p class="ajuda-intro">Se preferir, pode contactar-nos directamente a partir deste formulário. Seleccione o destinatário, escreva a mensagem e já está!</p>
+            
+            <form class="ajuda-form">
+              <div class="ajuda-form-group">
+                <label for="destinatario">Para:</label>
+                <select id="destinatario" name="destinatario" class="ajuda-select">
+                  <option value="gabinete-apoio-estudante" selected>Gabinete de Apoio ao Estudante</option>
+                </select>
+              </div>
+
+              <div class="ajuda-form-group">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" value="Sérgio Afonso Henriques Silva" class="ajuda-input" />
+              </div>
+
+              <div class="ajuda-form-group">
+                <label for="email">E-Mail:</label>
+                <input type="email" id="email" name="email" class="ajuda-input" />
+              </div>
+
+              <div class="ajuda-form-group">
+                <label for="assunto">Assunto:</label>
+                <input type="text" id="assunto" name="assunto" class="ajuda-input" />
+              </div>
+
+              <div class="ajuda-form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="6" class="ajuda-textarea"></textarea>
+              </div>
+
+              <div class="ajuda-form-actions">
+                <button type="submit" class="btn-enviar">Enviar</button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-content-left">
+        <a class="back" href="index.html">← Terminar sessão</a>
+      </div>
+      <div class="footer-logo">
+        <img src="assets/logo_uma.png" alt="Universidade da Madeira" />
+      </div>
+      <div class="footer-content-right">
+        <span>© Universidade da Madeira</span>
+      </div>
+    </footer>
+
+    <style>
+      .ajuda-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+
+      .ajuda-contactos-body {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+      }
+
+      .contacto-item {
+        padding: 20px;
+        background: rgba(26, 31, 35, 0.4);
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        transition: all 0.25s ease;
+      }
+
+      .contacto-item:hover {
+        background: rgba(26, 31, 35, 0.6);
+        border-color: rgba(255, 255, 255, 0.15);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      }
+
+      .contacto-item h3 {
+        color: var(--teal-light);
+        font-size: 16px;
+        font-weight: 600;
+        margin: 0 0 14px 0;
+      }
+
+      .contacto-item p {
+        color: var(--text);
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 8px 0;
+      }
+
+      .contacto-item a {
+        color: var(--link);
+        text-decoration: underline;
+      }
+
+      .contacto-item a:hover {
+        color: var(--teal-light);
+        text-decoration: none;
+        text-shadow: 0 0 8px rgba(155, 226, 245, 0.4);
+      }
+
+      .ajuda-intro {
+        color: var(--text);
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 0 0 24px 0;
+      }
+
+      .ajuda-form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .ajuda-form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .ajuda-form-group label {
+        font-size: 13px;
+        color: var(--text);
+        font-weight: 500;
+      }
+
+      .ajuda-input,
+      .ajuda-select,
+      .ajuda-textarea {
+        width: 100%;
+        padding: 10px 12px;
+        background: var(--panel-solid);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        color: var(--text);
+        font-size: 14px;
+        font-family: inherit;
+      }
+
+      .ajuda-select {
+        cursor: pointer;
+        appearance: none;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23b9c4ce' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-position: right 10px center;
+        padding-right: 35px;
+      }
+
+      .ajuda-select:focus,
+      .ajuda-input:focus,
+      .ajuda-textarea:focus {
+        outline: none;
+        border-color: var(--teal);
+        box-shadow: 0 0 0 3px rgba(10, 131, 164, 0.15), 0 0 12px rgba(10, 131, 164, 0.1);
+        background: rgba(26, 31, 35, 0.9);
+      }
+
+      .ajuda-textarea {
+        resize: vertical;
+        min-height: 120px;
+      }
+
+      .ajuda-form-actions {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 10px;
+      }
+
+      .btn-enviar {
+        padding: 12px 36px;
+        background: linear-gradient(135deg, var(--teal) 0%, var(--teal-dark) 100%);
+        border: 1px solid var(--teal);
+        border-radius: 6px;
+        color: white;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        box-shadow: 0 2px 8px rgba(10, 131, 164, 0.3);
+      }
+
+      .btn-enviar:hover {
+        background: linear-gradient(135deg, var(--teal-light) 0%, var(--teal) 100%);
+        border-color: var(--teal-light);
+        box-shadow: 0 4px 16px rgba(10, 131, 164, 0.4);
+        transform: translateY(-2px);
+      }
+
+      .btn-enviar:active {
+        transform: translateY(0);
+        box-shadow: 0 2px 8px rgba(10, 131, 164, 0.3);
+      }
+
+      @media (max-width: 920px) {
+        .ajuda-content {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </body>
+</html>

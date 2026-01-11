@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caderno de Estilos - InfoAlunos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styleguide.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Caderno de Estilos - InfoAlunos</h1>
+      <p>Componentes HTML e CSS puro (sem JavaScript)</p>
+    </header>
+
+    <!-- 1. Alternar entre tema claro/escuro -->
+    <section class="component-section">
+      <h2>1. Alternar entre tema claro/escuro</h2>
+      <div class="example">
+        <div class="theme-demo">
+          <p>Este texto adapta-se ao tema do sistema (claro/escuro)</p>
+          <div class="theme-box">
+            <p>Caixa de exemplo com tema claro/escuro</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Botões -->
+    <section class="component-section">
+      <h2>2. Botões</h2>
+      <div class="example">
+        <div class="btn-group">
+          <button class="btn btn-primary">Primário</button>
+          <button class="btn btn-secondary">Secundário</button>
+          <button class="btn btn-success">Sucesso</button>
+          <button class="btn btn-danger">Perigo</button>
+          <button class="btn btn-warning">Aviso</button>
+          <button class="btn btn-info">Informações</button>
+          <button class="btn btn-light">Claro</button>
+          <button class="btn btn-dark">Escuro</button>
+          <button class="btn btn-link">Link</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Tipografia -->
+    <section class="component-section">
+      <h2>3. Tipografia</h2>
+      <div class="example">
+        <h1>Page Title - 28px Bold</h1>
+        <h2>Secondary Title - 16px Bold</h2>
+        <h3>Tertiary Title - 14px Bold</h3>
+        <h4>Heading 4</h4>
+        <h5>Heading 5</h5>
+        <h6>Heading 6</h6>
+        <p class="text-link">Link - Montserrat 14px Medium</p>
+        <p class="text-placeholder">Input Placeholder - 14px Medium</p>
+        <p class="text-paragraph">Basic Paragraph - 12px Medium</p>
+        <p class="text-label">Board Summary Label - 12px Medium</p>
+        <p class="text-alert">Alert Message - 12px Medium</p>
+      </div>
+    </section>
+
+    <!-- 4. Accordion -->
+    <section class="component-section">
+      <h2>4. Accordion</h2>
+      <div class="example">
+        <details class="accordion-item">
+          <summary>Accordion Item #1</summary>
+          <div class="accordion-body">
+            <p>O corpo do accordion é mostrado por padrão. Pode ser estilizado com classes CSS ou pode usar CSS personalizado ou sobrescrever as variáveis padrão.</p>
+          </div>
+        </details>
+        <details class="accordion-item">
+          <summary>Accordion Item #2</summary>
+          <div class="accordion-body">
+            <p>Conteúdo do segundo item do accordion.</p>
+          </div>
+        </details>
+        <details class="accordion-item">
+          <summary>Accordion Item #3</summary>
+          <div class="accordion-body">
+            <p>Conteúdo do terceiro item do accordion.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 5. Alerts -->
+    <section class="component-section">
+      <h2>5. Alerts</h2>
+      <div class="example">
+        <svg style="display: none;">
+          <symbol id="info-fill" viewBox="0 0 16 16">
+            <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.808-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451.081.082.381 1.29.59zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/>
+          </symbol>
+          <symbol id="check-circle-fill" viewBox="0 0 16 16">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 4.384 6.323a.75.75 0 0 0-1.06 1.061l3.5 3.5a.75.75 0 0 0 1.137-.089l4-5.5a.75.75 0 0 0-.022-1.08z"/>
+          </symbol>
+          <symbol id="exclamation-triangle-fill" viewBox="0 0 16 16">
+            <path d="M8.982 1.566a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566zM8 5c.535 0 .954.462.9.995l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 5.995A.905.905 0 0 1 8 5zm.002 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+          </symbol>
+          <symbol id="x-circle-fill" viewBox="0 0 16 16">
+            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM5.354 4.646a.5.5 0 1 0-.708.708L7.293 8l-2.647 2.646a.5.5 0 0 0 .708.708L8 8.707l2.646 2.647a.5.5 0 0 0 .708-.708L8.707 8l2.647-2.646a.5.5 0 0 0-.708-.708L8 7.293 5.354 4.646z"/>
+          </symbol>
+        </svg>
+        <div class="alert alert-primary" role="alert">
+          <svg role="img" aria-label="Info:"><use href="#info-fill"/></svg>
+          <div>Um exemplo de alerta com um ícone</div>
+        </div>
+        <div class="alert alert-success" role="alert">
+          <svg role="img" aria-label="Sucesso:"><use href="#check-circle-fill"/></svg>
+          <div>Um exemplo de alerta de sucesso com um icone.</div>
+        </div>
+        <div class="alert alert-warning" role="alert">
+          <svg role="img" aria-label="Aviso:"><use href="#exclamation-triangle-fill"/></svg>
+          <div>Um exemplo de alerta de aviso com um icone</div>
+        </div>
+        <div class="alert alert-danger" role="alert">
+          <svg role="img" aria-label="Perigo:"><use href="#x-circle-fill"/></svg>
+          <div>Um exemplo de alerta de perigo com um icone</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Badge -->
+    <section class="component-section">
+      <h2>6. Badge</h2>
+      <div class="example">
+        <button class="btn btn-primary anchor-button" id="inbox-button">
+          Inbox
+          <span class="badge badge-danger anchor-badge">99+</span>
+          <span class="visually-hidden">unread messages</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 7. Breadcrumb -->
+    <section class="component-section">
+      <h2>7. Breadcrumb</h2>
+      <div class="example">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#">Home</a></li>
+            <li class="breadcrumb-item"><a href="#">Library</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Data</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 8. Cards -->
+    <section class="component-section">
+      <h2>8. Card (container query)</h2>
+      <div class="example card-container">
+        <div class="card">
+          <div class="card-header">
+            <img src="https://via.placeholder.com/40" alt="Avatar" class="card-avatar" />
+            <div>
+              <div class="card-name">Daniel Clifford</div>
+              <div class="card-verified">Verified Graduate</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-quote">I received a job offer mid-course, and the subjects I learned were current, if not more so, in the company I joined. I honestly feel I got every penny's worth.</p>
+            <p class="card-text">"I was an EMT for many years before I joined the bootcamp. I've been looking to make a transition and have heard some people who had an amazing experience here. I signed up for the free intro course and found it incredibly fun! I enrolled shortly thereafter. The next 12 weeks was the best - and most grueling - time of my life. Since completing the course, I've successfully switched careers, working as a Software Engineer at a VR startup."</p>
+          </div>
+        </div>
+        <div class="card card-gray">
+          <div class="card-header">
+            <img src="https://via.placeholder.com/40" alt="Avatar" class="card-avatar" />
+            <div>
+              <div class="card-name">Jonathan Walters</div>
+              <div class="card-verified">Verified Graduate</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="card-quote">The team was very supportive and kept me motivated</p>
+            <p class="card-text">"I started as a total newbie with virtually no coding skills. I now work as a mobile engineer for a big company. This was one of the best investments I've made in myself."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Dropdown -->
+    <section class="component-section">
+      <h2>9. DropDown (popover e anchor positioning)</h2>
+      <div class="example">
+        <nav>
+          <button id="anchor" popovertarget="target" class="btn btn-secondary">Toggle Dropdown Menu ▾</button>
+          <ul id="target" popover>
+            <li><a href="#">Link 1</a></li>
+            <li><a href="#">Link 2</a></li>
+            <li><a href="#">Link 3</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 10. Formulários -->
+    <section class="component-section">
+      <h2>10. Formulários</h2>
+      <div class="example">
+        <form class="form-example">
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Digite seu nome" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Digite seu email" />
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" placeholder="Digite sua mensagem" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 11. Tabelas -->
+    <section class="component-section">
+      <h2>11. Tabelas</h2>
+      <div class="example">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Email</th>
+              <th>Curso</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>João Silva</td>
+              <td>joao@example.com</td>
+              <td>Informática</td>
+              <td><button class="btn btn-sm btn-primary">Editar</button></td>
+            </tr>
+            <tr>
+              <td>Maria Santos</td>
+              <td>maria@example.com</td>
+              <td>Matemática</td>
+              <td><button class="btn btn-sm btn-primary">Editar</button></td>
+            </tr>
+            <tr>
+              <td>Pedro Costa</td>
+              <td>pedro@example.com</td>
+              <td>Física</td>
+              <td><button class="btn btn-sm btn-primary">Editar</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 12. Modal -->
+    <section class="component-section">
+      <h2>12. Modal (dialog)</h2>
+      <div class="example">
+        <div class="modal-wrapper">
+          <input type="checkbox" id="modal-toggle" class="modal-toggle" />
+          <label for="modal-toggle" class="btn btn-primary">Abrir Modal</label>
+          <div class="modal-overlay">
+            <label for="modal-toggle" class="modal-backdrop"></label>
+            <div class="modal">
+              <div class="modal-content">
+                <h3>Modal Title</h3>
+                <p>Este é um modal usando apenas CSS (sem JavaScript).</p>
+                <div class="modal-actions">
+                  <label for="modal-toggle" class="btn btn-primary">Fechar</label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Tabs -->
+    <section class="component-section">
+      <h2>13. Tabs</h2>
+      <div class="example">
+        <div class="tabs">
+          <input type="radio" id="tab1" name="tabs" checked />
+          <label for="tab1">Tab 1</label>
+          <input type="radio" id="tab2" name="tabs" />
+          <label for="tab2">Tab 2</label>
+          <input type="radio" id="tab3" name="tabs" />
+          <label for="tab3">Tab 3</label>
+          <div class="tab-content" id="content1">
+            <p>Conteúdo da Tab 1</p>
+          </div>
+          <div class="tab-content" id="content2">
+            <p>Conteúdo da Tab 2</p>
+          </div>
+          <div class="tab-content" id="content3">
+            <p>Conteúdo da Tab 3</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. Progress Bar -->
+    <section class="component-section">
+      <h2>14. Progress Bar</h2>
+      <div class="example">
+        <div class="progress">
+          <div class="progress-bar" style="width: 60%">60%</div>
+        </div>
+        <div class="progress">
+          <div class="progress-bar progress-bar-success" style="width: 80%">80%</div>
+        </div>
+        <div class="progress">
+          <div class="progress-bar progress-bar-warning" style="width: 40%">40%</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15. Spinner/Loading -->
+    <section class="component-section">
+      <h2>15. Spinner/Loading</h2>
+      <div class="example">
+        <div class="spinner"></div>
+        <div class="spinner spinner-sm"></div>
+      </div>
+    </section>
+
+    <!-- 16. Tooltip -->
+    <section class="component-section">
+      <h2>16. Tooltip</h2>
+      <div class="example">
+        <button class="btn btn-primary tooltip-trigger">
+          Hover me
+          <span class="tooltip">I'm a tooltip!</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 17. Pagination -->
+    <section class="component-section">
+      <h2>17. Pagination</h2>
+      <div class="example">
+        <nav aria-label="Page navigation">
+          <ul class="pagination">
+            <li><a href="#" aria-label="Previous">«</a></li>
+            <li><a href="#">1</a></li>
+            <li><a href="#" class="active">2</a></li>
+            <li><a href="#">3</a></li>
+            <li><a href="#">4</a></li>
+            <li><a href="#">5</a></li>
+            <li><a href="#" aria-label="Next">»</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 18. Navbar -->
+    <section class="component-section">
+      <h2>18. Navbar</h2>
+      <div class="example">
+        <nav class="navbar">
+          <div class="navbar-brand">InfoAlunos</div>
+          <ul class="navbar-nav">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Contactos</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 19. List Group -->
+    <section class="component-section">
+      <h2>19. List Group</h2>
+      <div class="example">
+        <ul class="list-group">
+          <li class="list-group-item">Item 1</li>
+          <li class="list-group-item active">Item 2 (ativo)</li>
+          <li class="list-group-item">Item 3</li>
+          <li class="list-group-item">Item 4</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 20. Toast/Notification -->
+    <section class="component-section">
+      <h2>20. Toast/Notification</h2>
+      <div class="example">
+        <div class="toast toast-success">
+          <div class="toast-header">Sucesso</div>
+          <div class="toast-body">Operação realizada com sucesso!</div>
+        </div>
+        <div class="toast toast-error">
+          <div class="toast-header">Erro</div>
+          <div class="toast-body">Ocorreu um erro ao processar.</div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
+
